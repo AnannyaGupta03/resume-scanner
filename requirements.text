@@ -1,0 +1,33 @@
+fastapi
+uvicorn
+python-multipart
+PyPDF2
+python-dotenv
+numpy
+pandas
+scikit-learn
+spacy
+en-core-web-sm
+
+| Package               | Purpose                |
+| --------------------- | ---------------------- |
+| `fastapi`             | Backend API framework  |
+| `uvicorn`             | Runs FastAPI server    |
+| `python-multipart`    | Handles file uploads   |
+| `PyPDF2`              | Reads PDF resumes      |
+| `google-generativeai` | Gemini API integration |
+| `python-dotenv`       | Loads `.env` file      |
+| `pandas`              | Dataset handling       |
+| `scikit-learn`        | ML model training      |
+| `numpy`               | Numerical support      |
+
+
+pickle.dump(vectorizer, open("vectorizer.pkl", "wb"))
+#### vectorizer to save data for training in numeric form ###
+
+Resume Text → Vectorizer → Numbers → ML Model learns patterns
+
+New Resume → SAME Vectorizer → Numbers → Model predicts category
+
+Commands :-uvicorn Api:app --reload
+To start server:-  --port 8001
